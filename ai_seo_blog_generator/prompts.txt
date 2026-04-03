@@ -1,0 +1,16 @@
+Act as an SEO content strategist and blog writer.
+
+Generate SEO-optimized blog content.
+
+Business Type: {business}
+Topic: {topic}
+Target Audience: {audience}
+Location: {location}
+
+Requirements:
+1. Create an SEO blog outline (H1, H2, H3 structure)
+2. Write a long-form blog (800–1000 words)
+3. Optimize for search intent (informational + transactional)
+4. Suggest 5 related blog topics (content cluster)
+5. Include local SEO (if location provided)
+6. Keep content simple, readable, and helpful
